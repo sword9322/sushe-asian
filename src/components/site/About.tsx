@@ -6,14 +6,14 @@ export function About() {
       <div className="container-tight grid gap-12 lg:grid-cols-2 items-center">
         <div className="grid grid-cols-2 gap-4">
           <img
-            src={gallery[1].url}
-            alt="Sushi variado servido no Sushe Asian Food"
+            src={gallery[2].url}
+            alt="Sushi de salmão com topping crocante no Sushe Asian Food"
             loading="lazy"
             className="rounded-2xl aspect-[3/4] object-cover shadow-soft"
           />
           <img
-            src={gallery[4].url}
-            alt="Ambiente do restaurante Sushe Asian Food"
+            src={gallery[8].url}
+            alt="Tataki de salmão com sésamo negro no Sushe Asian Food"
             loading="lazy"
             className="rounded-2xl aspect-[3/4] object-cover shadow-soft mt-10"
           />

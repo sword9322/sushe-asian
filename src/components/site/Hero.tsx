@@ -13,7 +13,7 @@ export function Hero() {
     <section id="inicio" className="relative min-h-[100svh] w-full overflow-hidden">
       <img
         src={heroImage}
-        alt="Tataki de atum servido no Sushe Asian Food"
+        alt="Tataki de salmão e pratos asiáticos no Sushe Asian Food"
         className="absolute inset-0 h-full w-full object-cover"
         fetchPriority="high"
       />

@@ -13,26 +13,30 @@ import g12 from "@/assets/gallery/g12.asset.json";
 import g13 from "@/assets/gallery/g13.asset.json";
 import g14 from "@/assets/gallery/g14.asset.json";
 import g15 from "@/assets/gallery/g15.asset.json";
+import hero from "@/assets/gallery/hero.asset.json";
 
 export type GalleryImage = { url: string; alt: string };
 
 export const gallery: GalleryImage[] = [
-  { url: g1.url, alt: "Rolinhos crocantes com molho no Sushe Asian Food" },
-  { url: g2.url, alt: "Prato de sushi variado com apresentação cuidada" },
-  { url: g3.url, alt: "Combinado de sushi fresco preparado no momento" },
-  { url: g4.url, alt: "Nigiri e sashimi de peixe fresco" },
-  { url: g5.url, alt: "Tataki de atum em cama de espinafres" },
-  { url: g6.url, alt: "Poke bowl com salmão e vegetais" },
-  { url: g7.url, alt: "Prato quente asiático" },
-  { url: g8.url, alt: "Gunkan especial da casa" },
-  { url: g9.url, alt: "Gyozas grelhadas com molho de soja" },
-  { url: g10.url, alt: "Detalhe de sushi criativo" },
-  { url: g11.url, alt: "Rolo especial do chef" },
-  { url: g12.url, alt: "Sobremesa asiática com matcha" },
-  { url: g13.url, alt: "Cocktail asiático refrescante" },
-  { url: g14.url, alt: "Mesa preparada com pratos de partilha" },
-  { url: g15.url, alt: "Detalhe da apresentação de sushi" },
+  { url: g1.url, alt: "Hot rolls crocantes com cream cheese e cebolinho" },
+  { url: g2.url, alt: "Cone crocante com tartare de salmão" },
+  { url: g3.url, alt: "Sushi de salmão com topping crocante em taça artesanal" },
+  { url: g4.url, alt: "Salada de algas wakame com lotus root frito" },
+  { url: g5.url, alt: "Gyozas grelhadas com molho e sementes de sésamo" },
+  { url: g6.url, alt: "Noodles de arroz com camarão e amendoins" },
+  { url: g7.url, alt: "Pad Thai com camarão grelhado e amendoins" },
+  { url: g8.url, alt: "Ramen com frango frito, ovo molinho e vegetais" },
+  { url: g9.url, alt: "Tataki de salmão com sésamo negro e tobiko" },
+  { url: g10.url, alt: "Tataki de atum com crosta de sésamo" },
+  { url: g11.url, alt: "Arroz frito com ovo estrelado e legumes" },
+  { url: g12.url, alt: "Bao buns pretos com recheio de marisco no bamboo steamer" },
+  { url: g13.url, alt: "Uramaki de salmão e abacate com tobiko" },
+  { url: g14.url, alt: "Bao buns pretos com camarão e ervas frescas" },
+  { url: g15.url, alt: "Pad Thai artístico com ovos mexidos e brotos" },
 ];
 
-export const heroImage = g5.url;
-export const previewImages = [g2.url, g9.url, g6.url, g11.url];
+export const heroImage = hero.url;
+export const previewImages = [g3.url, g5.url, g7.url, g13.url];
+
+/** Featured layout matching the original site gallery preview */
+export const galleryPreview = [gallery[0], gallery[7], gallery[9], gallery[12]];
